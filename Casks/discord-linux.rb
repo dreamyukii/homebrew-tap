@@ -1,8 +1,8 @@
 cask "discord-linux" do
-  version "1.0.174"
-  sha256 "7cb5d32427b57c854e2206ce1659c3e93c71249ea86026700ce5e168f780a281"
+  version "1.0.175"
+  sha256 "0fae5dd5402bf49fde03ee81dd6ae0188ed7b8e80073daa5937028b4e24aa117"
 
-  url "https://dl.discordapp.net/apps/linux/1.0.174/discord-1.0.174.tar.gz"
+  url "https://dl.discordapp.net/apps/linux/1.0.175/discord-1.0.175.tar.gz"
 
   name "Discord"
   desc "Voice, video and text communication platform"
