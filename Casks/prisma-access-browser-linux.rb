@@ -1,8 +1,8 @@
 cask "prisma-access-browser-linux" do
-  version "159.21.8.108"
-  sha256 "f34ea6b60c7d54b1a67316202bb27bc0c5b54b21aa5c5ff1458968576739402c"
+  version "159.21.9.113"
+  sha256 "44eaec2b0ea25e3ae8b1db3b7b3602e5e22f8eee9519a3fc4606b125ac6117aa"
 
-  url "https://updates.talon-sec.com/releases/Prisma%20Access%20Browser/linux_rpm/stable/x64/prisma-access-browser-stable-159-159.21.8.108-9e0e84d9.21.8.108-1.x86_64.rpm"
+  url "https://updates.talon-sec.com/releases/Prisma%20Access%20Browser/linux_rpm/stable/x64/prisma-access-browser-stable-159-159.21.9.113-9d5d98a0.21.9.113-1.x86_64.rpm"
 
   name "Prisma Access Browser"
   desc "Enterprise browser from Palo Alto Networks"
